@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #d3f09e;
+}
+
+.main {
+  display: flex;
+  justify-content: end;
+  margin: 10px;
+  border: 25px solid black;
+  border-radius: 10px;
+  width: fit-content;
+}
+.Creat {
+  padding-top: 30px;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 450px;
+  border-radius: 20px;
+  position: absolute;
+  background-color: white;
+}
+
+h1 {
+  text-align: center;
+  font-size: 30px;
+}
+#Email {
+  padding-left: 10px;
+  width: 300px;
+  height: 40px;
+  border: 1px solid rgb(190, 190, 190);
+  border-radius: 50px;
+}
+#password {
+  padding-left: 10px;
+  width: 300px;
+  height: 40px;
+  border: 1px solid rgb(190, 190, 190);
+  border-radius: 50px;
+}
+
+.Button {
+  background-color: #a3d95d;
+  border-radius: 10px;
+  border: transparent;
+
+  width: 300px;
+  height: 30px;
+}
+
+.btn {
+  height: 30px;
+  width: 30px;
+  background-color: #d3e1be;
+  border: transparent;
+  border-radius: 10px;
+}
+
+p {
+  text-align: center;
+}
+span {
+  color: #a3d95d;
+}
+
+.LogBtn {
+  background-color: transparent;
+  border: transparent;
+  color: #a3d95d;
+}
+
+.logDiv {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
